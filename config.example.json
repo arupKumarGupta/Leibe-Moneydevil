@@ -1,0 +1,12 @@
+{
+  "starting_liquid_corpus": 1000000,
+  "starting_monthly_sip": 50000,
+  "sip_annual_stepup": 0.10,
+  "annual_windfall_net": 1000000,
+  "windfall_annual_stepup": 0.08,
+  "starting_epf_corpus": 2000000,
+  "annual_epf_contribution": 300000,
+  "epf_interest_rate": 0.0815,
+  "equity_target_cagr": 0.15,
+  "projection_years": 15
+}

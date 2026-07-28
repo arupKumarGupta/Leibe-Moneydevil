@@ -1,0 +1,13 @@
+# Local Personal Data & Sensitive Files
+config.json
+my_financial_plan.json
+*.xlsx
+*.csv
+*.pdf
+tax/
+.env
+
+# Python & System Cache
+__pycache__/
+*.pyc
+.DS_Store
